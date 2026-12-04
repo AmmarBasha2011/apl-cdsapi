@@ -1,0 +1,20 @@
+{
+  "name": "cdsapi",
+  "package": "cdsapi",
+  "version": "1.0.0",
+  "title": "مكتبة cdsapi — مكتبة cdsapi للغة APL للغة APL",
+  "description": "مكتبة cdsapi للغة APL. كلمات عربية للغة APL تلف حزمة cdsapi.",
+  "entry": "cdsapi_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cdsapi"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cdsapi"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cdsapi"
+}
