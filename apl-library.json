@@ -3,7 +3,7 @@
  "package": "cdsapi",
  "version": "1.0.0",
  "title": "مكتبة cdsapi للغة APL",
- "description": "مكتبة cdsapi للغة APL. كلمات عربية للغة APL تلف حزمة cdsapi.",
+ "description": "جلب بيانات المناخ من Climate Data Store بأسماء عربية: بناء الطلب وقراءة الإعدادات.",
  "entry": "cdsapi_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
